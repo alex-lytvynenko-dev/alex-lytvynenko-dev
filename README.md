@@ -5,7 +5,6 @@ Recently building tools with AI features, using Claude and local language models
 
 **Cloud and data tools**
 - [eksplain](https://github.com/alex-lytvynenko-dev/eksplain): Kubernetes / Amazon EKS diagnostic tool
-- [lakeguard-preflight](https://github.com/CustosLacus/lakeguard-preflight): safety checks for AWS Glue jobs before they run
 
 **Mac apps**
 - [badger](https://github.com/alex-lytvynenko-dev/badger): keeps SSH tunnels open and reconnects them
