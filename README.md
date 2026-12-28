@@ -12,3 +12,5 @@ Recently building tools with AI features, using Claude and local language models
 
 **Network tools**
 - [jackfield](https://github.com/alex-lytvynenko-dev/jackfield): maps a home network with a Raspberry Pi; optional AI (Claude or a local model) identifies devices and answers questions about the network
+
+[LinkedIn](https://www.linkedin.com/in/alex-lytvynenko-422492151/)
